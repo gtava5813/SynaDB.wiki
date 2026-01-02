@@ -4,11 +4,11 @@ This document contains the complete release history for SynaDB.
 
 ---
 
-## v1.0.4 - MmapVectorStore & GWI
+## v1.0.5 - MmapVectorStore & GWI
 
 **Released:** January 2026  
-**PyPI:** [synadb 1.0.4](https://pypi.org/project/synadb/)  
-**Crates.io:** [synadb 1.0.4](https://crates.io/crates/synadb)
+**PyPI:** [synadb 1.0.5](https://pypi.org/project/synadb/)  
+**Crates.io:** [synadb 1.0.5](https://crates.io/crates/synadb)
 
 ### Highlights
 
@@ -732,7 +732,7 @@ pip install synadb
 
 ```toml
 [dependencies]
-synadb = "1.0.4"
+synadb = "1.0.5"
 ```
 
 ### Building from Source
